@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2
+LinearRegression,1085.8,1404.2,0.8118
+Ridge,1084.52,1402.65,0.8123
+Lasso,1085.76,1404.14,0.8119
