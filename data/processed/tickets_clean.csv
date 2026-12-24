@@ -1,0 +1,6 @@
+ticket_id,customer_id,category,priority,status
+201,1,Billing,High,Open
+202,2,Technical,Medium,Closed
+203,3,Delivery,Low,Open
+204,4,Billing,High,Open
+205,5,Technical,Medium,Closed

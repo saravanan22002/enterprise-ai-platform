@@ -1,0 +1,35 @@
+
+ENTERPRISE CUSTOMER INTELLIGENCE
+EXPLORATORY DATA ANALYSIS REPORT
+================================
+
+DATASET SUMMARY
+Customers: 5
+Sales records: 6
+Support tickets: 5
+
+SALES ANALYSIS
+Total revenue: 101000
+Average sale: 16833.33
+Highest sale: 25000
+Lowest sale: 9000
+
+REVENUE BY CUSTOMER
+ customer_id  amount
+           1   37000
+           2   25000
+           3   18000
+           4   12000
+           6    9000
+
+MONTHLY SALES
+  month  amount
+2026-01   40000
+2026-02   30000
+2026-03   31000
+
+SUPPORT TICKETS BY CATEGORY
+ category  ticket_count
+  Billing             2
+ Delivery             1
+Technical             2

@@ -1,0 +1,37 @@
+[
+    {
+        "ticket_id": 201,
+        "customer_id": 1,
+        "category": "Billing",
+        "priority": "High",
+        "status": "Open"
+    },
+    {
+        "ticket_id": 202,
+        "customer_id": 2,
+        "category": "Technical",
+        "priority": "Medium",
+        "status": "Closed"
+    },
+    {
+        "ticket_id": 203,
+        "customer_id": 3,
+        "category": "Delivery",
+        "priority": "Low",
+        "status": "Open"
+    },
+    {
+        "ticket_id": 204,
+        "customer_id": 4,
+        "category": "Billing",
+        "priority": "High",
+        "status": "Open"
+    },
+    {
+        "ticket_id": 205,
+        "customer_id": 5,
+        "category": "Technical",
+        "priority": "Medium",
+        "status": "Closed"
+    }
+]

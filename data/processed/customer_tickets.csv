@@ -1,0 +1,6 @@
+customer_id,name,city,age,annual_income,ticket_id,category,priority,status
+1,Arun,Chennai,28.0,500000,201,Billing,High,Open
+2,Priya,Bangalore,35.0,750000,202,Technical,Medium,Closed
+3,Kumar,Chennai,42.0,900000,203,Delivery,Low,Open
+4,Divya,Coimbatore,33.0,600000,204,Billing,High,Open
+5,Ravi,Madurai,31.0,550000,205,Technical,Medium,Closed
