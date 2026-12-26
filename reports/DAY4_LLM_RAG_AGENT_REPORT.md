@@ -1,0 +1,111 @@
+
+# Day 4 - LLM, RAG and AI Agent Report
+
+## 1. Project Overview
+
+Implemented an Enterprise AI Customer Intelligence and Operations Platform using Large Language Models, Retrieval-Augmented Generation (RAG), document analysis, FastAPI and a controlled AI agent.
+
+## 2. LLM Integration
+
+- Integrated Ollama for local LLM inference.
+- Model: Qwen 2.5 1.5B.
+- Created an Ollama client for generating responses.
+- Implemented company document analysis.
+
+## 3. RAG Pipeline
+
+Implemented the following workflow:
+
+1. Load company policy documents.
+2. Split documents into chunks.
+3. Generate embeddings using all-MiniLM-L6-v2.
+4. Store embeddings as NumPy arrays.
+5. Retrieve relevant chunks using cosine similarity.
+6. Generate answers using the Qwen LLM.
+
+Artifacts:
+- outputs/rag_results/document_embeddings.npy
+- outputs/rag_results/document_chunks.json
+
+## 4. Document Analyzer
+
+Created a document analyzer that generates:
+
+- Document summary
+- Key policy points
+- Important deadlines
+- Main business topics
+
+Output:
+- outputs/llm_results/company_policy_analysis.txt
+
+Note: LLM-generated analysis requires verification against the original document because models can produce unsupported statements.
+
+## 5. FastAPI Integration
+
+Created REST API endpoints:
+
+| Endpoint | Method | Purpose |
+|---|---|---|
+| /health | GET | Check API health |
+| /ask | POST | Ask questions using RAG |
+
+Tested the API using Swagger documentation.
+
+Verified:
+- Refund policy question returned the correct answer.
+- Unsupported salary increment question returned an appropriate no-information response.
+
+## 6. Controlled AI Agent
+
+Created an allowlisted tool-based agent with three tools:
+
+1. search_policy
+2. analyze_document
+3. classify_ticket
+
+The ticket classification tool reuses the trained category and sentiment models from Day 3.
+
+Unauthorized tools are blocked.
+
+## 7. Automated Testing
+
+Created tests/test_enterprise_agent.py.
+
+Test results:
+
+- Ticket classification: Passed
+- Empty ticket rejection: Passed
+- Policy search: Passed
+- Unauthorized tool blocking: Passed
+- Invalid tool blocking: Passed
+- Document analysis: Passed
+
+Total: 6 passed, 0 failed.
+
+## 8. Technologies Used
+
+- Python
+- Ollama
+- Qwen 2.5 1.5B
+- Sentence Transformers
+- Scikit-learn
+- NumPy
+- FastAPI
+- Uvicorn
+- Pytest
+
+## 9. Limitations and Future Improvements
+
+- Current policy document is a sample document.
+- The RAG pipeline needs a similarity threshold to filter irrelevant chunks.
+- Document chunking can be improved using sentence boundaries.
+- LLM-generated policy analysis requires factual validation.
+- NLP models use a small synthetic training dataset.
+- Production deployment needs authentication, authorization, logging and monitoring.
+
+## 10. Conclusion
+
+Successfully implemented a local LLM-powered document analysis and RAG system, exposed it through FastAPI, and integrated a controlled AI agent with existing machine learning models.
+
+The agent's automated test suite passed all six tests.
