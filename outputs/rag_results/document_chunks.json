@@ -1,0 +1,32 @@
+[
+    {
+        "filename": "company_policy.txt",
+        "chunk_id": 1,
+        "content": "COMPANY CUSTOMER SUPPORT AND OPERATIONS POLICY\n\n1. CUSTOMER SUPPORT\nThe customer support team must respond to customer queries within 24 business hours.\nHigh-priority complaints must be reviewed within 4 business hours.\nEvery customer complaint must have a unique ticket ID.\n\n2. REFUND POLICY\nCustome"
+    },
+    {
+        "filename": "company_policy.txt",
+        "chunk_id": 2,
+        "content": "have a unique ticket ID.\n\n2. REFUND POLICY\nCustomers can request a refund within 7 calendar days of purchase.\nRefund requests must include the transaction ID and reason.\nApproved refunds should be processed within 5 business days.\nDuplicate payment complaints must be escalated to the billing team."
+    },
+    {
+        "filename": "company_policy.txt",
+        "chunk_id": 3,
+        "content": "omplaints must be escalated to the billing team.\n\n3. DATA SECURITY\nCustomer personal information must be kept confidential.\nEmployees must never share customer passwords or payment card details.\nAccess to customer records must be restricted to authorized employees.\nSensitive customer information mus"
+    },
+    {
+        "filename": "company_policy.txt",
+        "chunk_id": 4,
+        "content": "ized employees.\nSensitive customer information must be masked in reports.\n\n4. CUSTOMER CHURN PREVENTION\nCustomers with repeated complaints should receive additional support.\nThe customer success team should review high-risk customers every week.\nCustomer satisfaction feedback should be collected aft"
+    },
+    {
+        "filename": "company_policy.txt",
+        "chunk_id": 5,
+        "content": "omer satisfaction feedback should be collected after issue resolution.\n\n5. ESCALATION PROCESS\nUnresolved technical issues must be escalated to the technical support team.\nBilling disputes must be escalated to the finance team.\nCritical customer complaints must be reported to the operations manager."
+    },
+    {
+        "filename": "company_policy.txt",
+        "chunk_id": 6,
+        "content": "aints must be reported to the operations manager.\n\nEND OF POLICY"
+    }
+]
