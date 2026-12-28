@@ -86,3 +86,52 @@ Results:
 - Organization extraction: Passed
 
 Total project tests: 15 passed, 0 failed.
+
+
+
+## PyTorch Neural Network Classification
+
+### Model Architecture
+Implemented a feed-forward neural network using PyTorch.
+
+Architecture:
+- TF-IDF input features
+- Input layer: 64 neurons
+- ReLU activation
+- Dropout: 0.2
+- Hidden layer: 32 neurons
+- ReLU activation
+- Output layer: 3 ticket categories
+
+Training configuration:
+- Optimizer: Adam
+- Loss function: CrossEntropyLoss
+- Learning rate: 0.001
+- Epochs: 30
+- Batch size: 8
+
+### Model Comparison
+
+Compared two models using the same stratified 80/20 train-test split.
+
+| Metric | Logistic Regression | PyTorch Neural Network |
+|---|---:|---:|
+| Accuracy | 83.33% | 83.33% |
+| Precision | 88.89% | 88.89% |
+| Recall | 83.33% | 83.33% |
+| F1-score | 82.22% | 82.22% |
+
+### Saved Artifacts
+- `src/train_ticket_nn.py`
+- `src/compare_ticket_models.py`
+- `models/ticket_nn_model.pth`
+- `outputs/nlp_results/ticket_model_comparison.csv`
+
+### Evaluation Limitations
+- The dataset contains only 30 synthetic tickets.
+- The test set contains only 6 tickets.
+- Results are preliminary and cannot establish production performance.
+- A larger real-world labelled dataset and repeated evaluation are required.
+
+### Conclusion
+Implemented and evaluated a PyTorch neural network for ticket category classification. Compared it with the TF-IDF and Logistic Regression baseline using identical test data. Both models achieved 83.33% accuracy and 82.22% weighted F1-score.
