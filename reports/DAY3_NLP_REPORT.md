@@ -135,3 +135,50 @@ Compared two models using the same stratified 80/20 train-test split.
 
 ### Conclusion
 Implemented and evaluated a PyTorch neural network for ticket category classification. Compared it with the TF-IDF and Logistic Regression baseline using identical test data. Both models achieved 83.33% accuracy and 82.22% weighted F1-score.
+
+
+
+## DistilBERT Transformer Classification
+
+### Model
+- Pretrained model: distilbert-base-uncased
+- Architecture: DistilBERT
+- Parameters: approximately 66.4 million
+- Encoder: Frozen pretrained encoder
+- Training: Classification head only
+- Epochs: 3
+- Batch size: 4
+- Maximum sequence length: 128
+- Optimizer: AdamW
+
+### Evaluation Results
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 66.67% |
+| Weighted Precision | 72.22% |
+| Weighted Recall | 66.67% |
+| Weighted F1-score | 65.56% |
+
+### Model Artifacts
+- `src/train_distilbert_classifier.py`
+- `models/distilbert_ticket_classifier/`
+- `outputs/nlp_results/distilbert_classification_report.csv`
+
+### Comparison of Three Models
+
+| Model | Accuracy |
+|---|---:|
+| TF-IDF + Logistic Regression | 83.33% |
+| TF-IDF + PyTorch Neural Network | 83.33% |
+| DistilBERT | 66.67% |
+
+### Limitations
+- Only 30 synthetic tickets were available.
+- Evaluation used only 6 test tickets.
+- The DistilBERT encoder was frozen.
+- Only the classification head was trained.
+- Results are preliminary and require validation on a larger real-world dataset.
+
+### Conclusion
+Implemented a Transformer-based ticket classification experiment using pretrained DistilBERT. Compared its results with traditional machine learning and a PyTorch neural network.
