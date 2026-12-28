@@ -8,3 +8,5 @@ __pycache__/
 !.env.example
 .DS_Store
 models/distilbert_ticket_classifier/
+# Qdrant local database
+outputs/qdrant_db/

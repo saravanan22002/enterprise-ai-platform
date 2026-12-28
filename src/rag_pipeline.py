@@ -2,18 +2,19 @@
 import json
 import re
 import requests
-import numpy as np
 
 from pathlib import Path
 from sentence_transformers import SentenceTransformer
-from sklearn.metrics.pairwise import cosine_similarity
 from rank_bm25 import BM25Okapi
+from qdrant_client import QdrantClient
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 RESULT_DIR = BASE_DIR / "outputs" / "rag_results"
 
-EMBEDDING_FILE = RESULT_DIR / "document_embeddings.npy"
 CHUNKS_FILE = RESULT_DIR / "document_chunks.json"
+DB_PATH = BASE_DIR / "outputs" / "qdrant_db"
+
+COLLECTION_NAME = "enterprise_documents"
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "qwen2.5:1.5b"
@@ -23,6 +24,18 @@ RRF_K = 60
 
 # Load embedding model once.
 embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
+
+# Load document chunks for BM25 search.
+with open(CHUNKS_FILE, "r", encoding="utf-8") as file:
+    chunks = json.load(file)
+
+# Connect to local Qdrant database.
+client = QdrantClient(path=str(DB_PATH))
+
+if not client.collection_exists(COLLECTION_NAME):
+    raise RuntimeError(
+        "Qdrant collection not found. Run src/qdrant_store.py first."
+    )
 
 
 def tokenize(text):
@@ -34,31 +47,31 @@ def retrieve_documents(query, top_k=3):
     if not query or not query.strip():
         return []
 
-    if not EMBEDDING_FILE.exists() or not CHUNKS_FILE.exists():
-        raise FileNotFoundError("RAG document data files are missing.")
+    if not chunks:
+        return []
 
-    embeddings = np.load(EMBEDDING_FILE)
-
-    with open(CHUNKS_FILE, "r", encoding="utf-8") as file:
-        chunks = json.load(file)
-
-    if len(chunks) != len(embeddings):
-        raise ValueError("Chunk and embedding counts do not match.")
-
-    # Vector search
+    # Qdrant vector search.
     query_embedding = embedding_model.encode(
-        [query],
+        query,
         convert_to_numpy=True
-    )
+    ).tolist()
 
-    similarities = cosine_similarity(
-        query_embedding,
-        embeddings
-    )[0]
+    vector_results = client.query_points(
+        collection_name=COLLECTION_NAME,
+        query=query_embedding,
+        limit=len(chunks)
+    ).points
 
-    vector_ranking = np.argsort(similarities)[::-1]
+    vector_scores = {}
+    vector_ranking = []
 
-    # BM25 keyword search
+    for result in vector_results:
+        point_id = int(result.id)
+
+        vector_scores[point_id] = float(result.score)
+        vector_ranking.append(point_id)
+
+    # BM25 keyword search.
     tokenized_chunks = [
         tokenize(chunk["content"])
         for chunk in chunks
@@ -68,20 +81,23 @@ def retrieve_documents(query, top_k=3):
     query_tokens = tokenize(query)
 
     bm25_scores = bm25.get_scores(query_tokens)
-    bm25_ranking = np.argsort(bm25_scores)[::-1]
+    bm25_ranking = [
+        int(index)
+        for index in bm25_scores.argsort()[::-1]
+    ]
 
-    # Reciprocal Rank Fusion
+    # Reciprocal Rank Fusion.
     rrf_scores = {}
 
-    for rank, index in enumerate(vector_ranking, start=1):
-        rrf_scores[index] = (
-            rrf_scores.get(index, 0)
+    for rank, point_id in enumerate(vector_ranking, start=1):
+        rrf_scores[point_id] = (
+            rrf_scores.get(point_id, 0)
             + 1 / (RRF_K + rank)
         )
 
-    for rank, index in enumerate(bm25_ranking, start=1):
-        rrf_scores[index] = (
-            rrf_scores.get(index, 0)
+    for rank, point_id in enumerate(bm25_ranking, start=1):
+        rrf_scores[point_id] = (
+            rrf_scores.get(point_id, 0)
             + 1 / (RRF_K + rank)
         )
 
@@ -93,18 +109,21 @@ def retrieve_documents(query, top_k=3):
 
     results = []
 
-    for index in hybrid_ranking:
+    for point_id in hybrid_ranking:
 
-        similarity = float(similarities[index])
+        similarity = vector_scores.get(point_id, 0.0)
 
-        # Keep the semantic relevance safeguard.
         if similarity < SIMILARITY_THRESHOLD:
             continue
 
-        result = chunks[index].copy()
+        if point_id < 0 or point_id >= len(chunks):
+            continue
+
+        result = chunks[point_id].copy()
+
         result["similarity_score"] = round(similarity, 4)
         result["hybrid_score"] = round(
-            rrf_scores[index], 6
+            rrf_scores[point_id], 6
         )
 
         results.append(result)
@@ -123,7 +142,6 @@ def generate_answer(question, context):
             "in the company documents."
         )
 
-    
     prompt = f"""
 You are a precise enterprise policy assistant.
 
@@ -155,7 +173,6 @@ QUESTION:
 ANSWER:
 """
 
-
     payload = {
         "model": MODEL_NAME,
         "prompt": prompt,
@@ -175,39 +192,41 @@ ANSWER:
 
 if __name__ == "__main__":
 
-    print("Enterprise AI - Hybrid RAG Question Answering")
-    print("----------------------------------------------")
+    print("Enterprise AI - Qdrant Hybrid RAG")
+    print("---------------------------------")
 
-    question = input("\nEnter your question: ").strip()
+    try:
+        question = input("\nEnter your question: ").strip()
 
-    if not question:
-        print("Please enter a valid question.")
-
-    else:
-
-        retrieved_chunks = retrieve_documents(question)
-
-        if not retrieved_chunks:
-            print("\nNo sufficiently relevant documents found.")
+        if not question:
+            print("Please enter a valid question.")
 
         else:
+            retrieved_chunks = retrieve_documents(question)
 
-            context = "\n\n".join(
-                chunk["content"]
-                for chunk in retrieved_chunks
-            )
+            if not retrieved_chunks:
+                print("\nNo sufficiently relevant documents found.")
 
-            answer = generate_answer(question, context)
-
-            print("\nRetrieved Sources:")
-
-            for chunk in retrieved_chunks:
-                print(
-                    f"- {chunk['filename']} "
-                    f"(Chunk {chunk['chunk_id']}) "
-                    f"[Vector: {chunk['similarity_score']}, "
-                    f"RRF: {chunk['hybrid_score']}]"
+            else:
+                context = "\n\n".join(
+                    chunk["content"]
+                    for chunk in retrieved_chunks
                 )
 
-            print("\nGenerated Answer:")
-            print(answer)
+                answer = generate_answer(question, context)
+
+                print("\nRetrieved Sources:")
+
+                for chunk in retrieved_chunks:
+                    print(
+                        f"- {chunk['filename']} "
+                        f"(Chunk {chunk['chunk_id']}) "
+                        f"[Vector: {chunk['similarity_score']}, "
+                        f"RRF: {chunk['hybrid_score']}]"
+                    )
+
+                print("\nGenerated Answer:")
+                print(answer)
+
+    finally:
+        client.close()

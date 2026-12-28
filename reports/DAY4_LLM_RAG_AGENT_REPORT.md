@@ -142,3 +142,45 @@ Tested the hybrid RAG pipeline through FastAPI Swagger UI.
 - The assessment requirement of 50+ documents is not yet completed.
 - Retrieval quality and similarity threshold require evaluation on a larger document collection.
 - RAGAS evaluation and a 20–30 question golden dataset are still pending.
+
+
+## Qdrant Vector Database Integration
+
+### Implementation
+Integrated Qdrant local vector database into the Hybrid RAG pipeline.
+
+Technologies:
+- Qdrant Client 1.21.0
+- Sentence Transformers (`all-MiniLM-L6-v2`)
+- Vector dimensions: 384
+- Distance metric: Cosine similarity
+- Collection: `enterprise_documents`
+
+### Data Storage
+- Stored 6 document chunks in Qdrant.
+- Stored corresponding 384-dimensional embeddings.
+- Verified collection status as green.
+- Implemented persistent local storage in `outputs/qdrant_db`.
+
+### Hybrid Retrieval Architecture
+The updated retrieval pipeline combines:
+1. Qdrant vector similarity search.
+2. BM25 keyword search.
+3. Reciprocal Rank Fusion (RRF).
+4. Similarity threshold filtering.
+
+### Testing Results
+
+| Test | Result |
+|---|---|
+| Qdrant collection verification | Passed |
+| Qdrant vector search | Passed |
+| Supported policy question | Passed |
+| Unsupported question filtering | Passed |
+| FastAPI supported question | HTTP 200 |
+| FastAPI unsupported question | HTTP 200 |
+
+### Current Limitations
+- Tested with only 6 chunks from one sample policy document.
+- The assessment requirement of 50+ documents remains pending.
+- Production deployment, access control and larger-scale retrieval evaluation remain future work.
