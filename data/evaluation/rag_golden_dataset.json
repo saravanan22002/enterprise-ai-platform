@@ -1,0 +1,159 @@
+{
+    "dataset_name": "Enterprise Customer Support RAG Evaluation",
+    "source_document": "data\\documents\\company_policy.txt",
+    "total_questions": 25,
+    "supported_questions": 20,
+    "unsupported_questions": 5,
+    "questions": [
+        {
+            "question": "Within how many business hours must customer support respond to queries?",
+            "answer": "Within 24 business hours.",
+            "supported": true,
+            "context": "The customer support team must respond to customer queries within 24 business hours."
+        },
+        {
+            "question": "When must high-priority complaints be reviewed?",
+            "answer": "Within 4 business hours.",
+            "supported": true,
+            "context": "High-priority complaints must be reviewed within 4 business hours."
+        },
+        {
+            "question": "Does every customer complaint need a ticket ID?",
+            "answer": "Yes. Every customer complaint must have a unique ticket ID.",
+            "supported": true,
+            "context": "Every customer complaint must have a unique ticket ID."
+        },
+        {
+            "question": "How many days after purchase can a customer request a refund?",
+            "answer": "Within 7 calendar days of purchase.",
+            "supported": true,
+            "context": "Customers can request a refund within 7 calendar days of purchase."
+        },
+        {
+            "question": "What information must a refund request include?",
+            "answer": "The transaction ID and the reason for the refund.",
+            "supported": true,
+            "context": "Refund requests must include the transaction ID and reason."
+        },
+        {
+            "question": "How quickly should approved refunds be processed?",
+            "answer": "Within 5 business days.",
+            "supported": true,
+            "context": "Approved refunds should be processed within 5 business days."
+        },
+        {
+            "question": "Which team handles duplicate payment complaints?",
+            "answer": "The billing team.",
+            "supported": true,
+            "context": "Duplicate payment complaints must be escalated to the billing team."
+        },
+        {
+            "question": "Must customer personal information remain confidential?",
+            "answer": "Yes. Customer personal information must be kept confidential.",
+            "supported": true,
+            "context": "Customer personal information must be kept confidential."
+        },
+        {
+            "question": "Can employees share customer passwords?",
+            "answer": "No. Employees must never share customer passwords.",
+            "supported": true,
+            "context": "Employees must never share customer passwords or payment card details."
+        },
+        {
+            "question": "Can employees share customer payment card details?",
+            "answer": "No. Employees must never share payment card details.",
+            "supported": true,
+            "context": "Employees must never share customer passwords or payment card details."
+        },
+        {
+            "question": "Who should have access to customer records?",
+            "answer": "Only authorized employees.",
+            "supported": true,
+            "context": "Access to customer records must be restricted to authorized employees."
+        },
+        {
+            "question": "How should sensitive customer information appear in reports?",
+            "answer": "It must be masked.",
+            "supported": true,
+            "context": "Sensitive customer information must be masked in reports."
+        },
+        {
+            "question": "What support should customers with repeated complaints receive?",
+            "answer": "They should receive additional support.",
+            "supported": true,
+            "context": "Customers with repeated complaints should receive additional support."
+        },
+        {
+            "question": "How often should high-risk customers be reviewed?",
+            "answer": "Every week.",
+            "supported": true,
+            "context": "The customer success team should review high-risk customers every week."
+        },
+        {
+            "question": "When should customer satisfaction feedback be collected?",
+            "answer": "After issue resolution.",
+            "supported": true,
+            "context": "Customer satisfaction feedback should be collected after issue resolution."
+        },
+        {
+            "question": "Where should unresolved technical issues be escalated?",
+            "answer": "To the technical support team.",
+            "supported": true,
+            "context": "Unresolved technical issues must be escalated to the technical support team."
+        },
+        {
+            "question": "Which team handles billing disputes?",
+            "answer": "The finance team.",
+            "supported": true,
+            "context": "Billing disputes must be escalated to the finance team."
+        },
+        {
+            "question": "Who must receive reports about critical customer complaints?",
+            "answer": "The operations manager.",
+            "supported": true,
+            "context": "Critical customer complaints must be reported to the operations manager."
+        },
+        {
+            "question": "What is the deadline for reviewing a high-priority complaint?",
+            "answer": "Within 4 business hours.",
+            "supported": true,
+            "context": "High-priority complaints must be reviewed within 4 business hours."
+        },
+        {
+            "question": "What should happen when a customer has repeated complaints?",
+            "answer": "The customer should receive additional support.",
+            "supported": true,
+            "context": "Customers with repeated complaints should receive additional support."
+        },
+        {
+            "question": "What is the company's annual employee bonus percentage?",
+            "answer": "This information is not specified in the company policy.",
+            "supported": false,
+            "context": ""
+        },
+        {
+            "question": "How many vacation days do employees receive?",
+            "answer": "This information is not specified in the company policy.",
+            "supported": false,
+            "context": ""
+        },
+        {
+            "question": "What is the company's office opening time?",
+            "answer": "This information is not specified in the company policy.",
+            "supported": false,
+            "context": ""
+        },
+        {
+            "question": "What is the minimum employee salary?",
+            "answer": "This information is not specified in the company policy.",
+            "supported": false,
+            "context": ""
+        },
+        {
+            "question": "Which courier company does the business use?",
+            "answer": "This information is not specified in the company policy.",
+            "supported": false,
+            "context": ""
+        }
+    ]
+}
