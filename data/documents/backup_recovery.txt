@@ -1,0 +1,7 @@
+BACKUP AND RECOVERY GUIDELINES
+
+This is a synthetic demonstration guideline.
+Important business data should be backed up using approved systems.
+Backup operations should be monitored.
+Recovery procedures should be tested periodically.
+Backup failures should be reported.

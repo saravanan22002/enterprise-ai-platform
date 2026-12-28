@@ -1,0 +1,7 @@
+CUSTOMER COMPLAINT HANDLING
+
+This is a synthetic demonstration guideline.
+Employees should listen carefully to customer complaints.
+Complaint details should be recorded accurately.
+Staff should identify the department responsible for resolution.
+Customers should be informed when a complaint is escalated.

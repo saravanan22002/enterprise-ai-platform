@@ -1,0 +1,7 @@
+SYSTEM MAINTENANCE PROCEDURE
+
+This is a synthetic demonstration guideline.
+System maintenance should follow an approved schedule.
+Affected users should receive appropriate notifications.
+Changes should be documented.
+System availability should be checked after maintenance.

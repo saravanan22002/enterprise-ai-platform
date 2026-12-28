@@ -1,0 +1,7 @@
+SYSTEM ACCESS CONTROL
+
+This is a synthetic demonstration guideline.
+System access should follow the principle of least privilege.
+Access requests should receive appropriate approval.
+Access permissions should be reviewed periodically.
+Access should be revoked when no longer required.

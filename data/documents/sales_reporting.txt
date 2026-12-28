@@ -1,0 +1,7 @@
+SALES REPORTING GUIDELINES
+
+This is a synthetic demonstration guideline.
+Sales reports should use verified business records.
+Report definitions should be consistent.
+Sensitive customer information should be masked.
+Report corrections should be documented.

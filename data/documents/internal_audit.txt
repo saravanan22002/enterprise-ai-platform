@@ -1,0 +1,7 @@
+INTERNAL AUDIT GUIDELINES
+
+This is a synthetic demonstration guideline.
+Audit activities should follow approved procedures.
+Relevant records should be available to authorized auditors.
+Findings should be documented accurately.
+Corrective actions should be tracked.

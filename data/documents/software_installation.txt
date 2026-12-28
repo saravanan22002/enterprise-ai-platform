@@ -1,0 +1,7 @@
+SOFTWARE INSTALLATION GUIDELINES
+
+This is a synthetic demonstration guideline.
+Employees should use approved software.
+Installation requests should receive authorization.
+Software sources should be verified.
+Unapproved applications should be reported.

@@ -1,5 +1,65 @@
 [
     {
+        "filename": "access_control.txt",
+        "chunk_id": 1,
+        "content": "SYSTEM ACCESS CONTROL\n\nThis is a synthetic demonstration guideline.\nSystem access should follow the principle of least privilege.\nAccess requests should receive appropriate approval.\nAccess permissions should be reviewed periodically.\nAccess should be revoked when no longer required."
+    },
+    {
+        "filename": "access_control.txt",
+        "chunk_id": 2,
+        "content": "e revoked when no longer required."
+    },
+    {
+        "filename": "backup_recovery.txt",
+        "chunk_id": 1,
+        "content": "BACKUP AND RECOVERY GUIDELINES\n\nThis is a synthetic demonstration guideline.\nImportant business data should be backed up using approved systems.\nBackup operations should be monitored.\nRecovery procedures should be tested periodically.\nBackup failures should be reported."
+    },
+    {
+        "filename": "backup_recovery.txt",
+        "chunk_id": 2,
+        "content": "should be reported."
+    },
+    {
+        "filename": "billing_audit_records.txt",
+        "chunk_id": 1,
+        "content": "BILLING AUDIT RECORDS\n\nThis is a synthetic demonstration guideline.\nBilling adjustments should have an audit trail.\nEmployees should document the reason for each adjustment.\nAccess to billing records should be restricted.\nAudit findings should be reported through approved channels."
+    },
+    {
+        "filename": "billing_audit_records.txt",
+        "chunk_id": 2,
+        "content": "orted through approved channels."
+    },
+    {
+        "filename": "billing_dispute_management.txt",
+        "chunk_id": 1,
+        "content": "BILLING DISPUTE MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nBilling disputes should be recorded with supporting details.\nEmployees should review relevant invoices and transaction records.\nUnresolved disputes should be referred to the finance team.\nCustomers should receive clear status u"
+    },
+    {
+        "filename": "billing_dispute_management.txt",
+        "chunk_id": 2,
+        "content": "ance team.\nCustomers should receive clear status updates."
+    },
+    {
+        "filename": "billing_invoice_management.txt",
+        "chunk_id": 1,
+        "content": "BILLING AND INVOICE MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nInvoices should contain accurate transaction information.\nBilling records should be checked before an invoice is issued.\nCorrections should be documented.\nCustomer billing information must be protected."
+    },
+    {
+        "filename": "billing_invoice_management.txt",
+        "chunk_id": 2,
+        "content": "nformation must be protected."
+    },
+    {
+        "filename": "business_continuity.txt",
+        "chunk_id": 1,
+        "content": "BUSINESS CONTINUITY GUIDELINES\n\nThis is a synthetic demonstration guideline.\nCritical business processes should have documented continuity plans.\nResponsible employees should understand recovery procedures.\nContinuity plans should be reviewed periodically.\nDisruptions should be recorded and assessed"
+    },
+    {
+        "filename": "business_continuity.txt",
+        "chunk_id": 2,
+        "content": "cally.\nDisruptions should be recorded and assessed."
+    },
+    {
         "filename": "company_policy.txt",
         "chunk_id": 1,
         "content": "COMPANY CUSTOMER SUPPORT AND OPERATIONS POLICY\n\n1. CUSTOMER SUPPORT\nThe customer support team must respond to customer queries within 24 business hours.\nHigh-priority complaints must be reviewed within 4 business hours.\nEvery customer complaint must have a unique ticket ID.\n\n2. REFUND POLICY\nCustome"
@@ -28,5 +88,435 @@
         "filename": "company_policy.txt",
         "chunk_id": 6,
         "content": "aints must be reported to the operations manager.\n\nEND OF POLICY"
+    },
+    {
+        "filename": "complaint_handling.txt",
+        "chunk_id": 1,
+        "content": "CUSTOMER COMPLAINT HANDLING\n\nThis is a synthetic demonstration guideline.\nEmployees should listen carefully to customer complaints.\nComplaint details should be recorded accurately.\nStaff should identify the department responsible for resolution.\nCustomers should be informed when a complaint is escal"
+    },
+    {
+        "filename": "complaint_handling.txt",
+        "chunk_id": 2,
+        "content": "omers should be informed when a complaint is escalated."
+    },
+    {
+        "filename": "crm_data_quality.txt",
+        "chunk_id": 1,
+        "content": "CRM DATA QUALITY\n\nThis is a synthetic demonstration guideline.\nCRM records should contain accurate information.\nEmployees should update outdated contact details.\nDuplicate customer records should be reported.\nAccess to customer information should remain controlled."
+    },
+    {
+        "filename": "crm_data_quality.txt",
+        "chunk_id": 2,
+        "content": "ain controlled."
+    },
+    {
+        "filename": "customer_communication.txt",
+        "chunk_id": 1,
+        "content": "CUSTOMER COMMUNICATION GUIDELINES\n\nThis is a synthetic demonstration guideline.\nEmployees should communicate clearly and respectfully.\nCustomer questions should receive understandable responses.\nStaff should avoid making promises that are not approved.\nImportant customer communications should be doc"
+    },
+    {
+        "filename": "customer_communication.txt",
+        "chunk_id": 2,
+        "content": "d.\nImportant customer communications should be documented."
+    },
+    {
+        "filename": "customer_feedback.txt",
+        "chunk_id": 1,
+        "content": "CUSTOMER FEEDBACK MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nCustomer feedback should be collected through approved channels.\nFeedback should be categorized by topic.\nRecurring concerns should be shared with relevant departments.\nImprovement actions should be documented."
+    },
+    {
+        "filename": "customer_feedback.txt",
+        "chunk_id": 2,
+        "content": "ement actions should be documented."
+    },
+    {
+        "filename": "customer_relationship_management.txt",
+        "chunk_id": 1,
+        "content": "CUSTOMER RELATIONSHIP MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nCustomer interactions should be documented in approved systems.\nEmployees should use accurate customer information.\nCustomer preferences should be handled appropriately.\nRelationship concerns should be shared with respons"
+    },
+    {
+        "filename": "customer_relationship_management.txt",
+        "chunk_id": 2,
+        "content": "elationship concerns should be shared with responsible teams."
+    },
+    {
+        "filename": "data_classification.txt",
+        "chunk_id": 1,
+        "content": "DATA CLASSIFICATION GUIDELINES\n\nThis is a synthetic demonstration guideline.\nBusiness information should be classified according to sensitivity.\nConfidential information should use approved storage systems.\nEmployees should follow handling requirements for each classification.\nUnusual data exposure"
+    },
+    {
+        "filename": "data_classification.txt",
+        "chunk_id": 2,
+        "content": "ts for each classification.\nUnusual data exposure should be reported."
+    },
+    {
+        "filename": "data_retention.txt",
+        "chunk_id": 1,
+        "content": "DATA RETENTION GUIDELINES\n\nThis is a synthetic demonstration guideline.\nBusiness records should follow approved retention schedules.\nUnnecessary copies of sensitive information should be avoided.\nRecords should be disposed of using approved procedures.\nRetention exceptions should be authorized."
+    },
+    {
+        "filename": "data_retention.txt",
+        "chunk_id": 2,
+        "content": "s.\nRetention exceptions should be authorized."
+    },
+    {
+        "filename": "delivery_address_verification.txt",
+        "chunk_id": 1,
+        "content": "DELIVERY ADDRESS VERIFICATION\n\nThis is a synthetic demonstration guideline.\nDelivery addresses should be checked before dispatch.\nAddress corrections should be documented.\nCustomer contact details should be protected.\nUnclear delivery information should be referred for confirmation."
+    },
+    {
+        "filename": "delivery_address_verification.txt",
+        "chunk_id": 2,
+        "content": "uld be referred for confirmation."
+    },
+    {
+        "filename": "delivery_exception_handling.txt",
+        "chunk_id": 1,
+        "content": "DELIVERY EXCEPTION HANDLING\n\nThis is a synthetic demonstration guideline.\nFailed delivery attempts should be recorded.\nThe reason for each exception should be investigated.\nFollow-up actions should be assigned to the responsible team.\nCustomers should receive appropriate updates."
+    },
+    {
+        "filename": "delivery_exception_handling.txt",
+        "chunk_id": 2,
+        "content": "d receive appropriate updates."
+    },
+    {
+        "filename": "delivery_tracking.txt",
+        "chunk_id": 1,
+        "content": "DELIVERY TRACKING GUIDELINES\n\nThis is a synthetic demonstration guideline.\nShipment references should be recorded accurately.\nDelivery status should be checked through approved tracking sources.\nDelayed shipments should be investigated.\nCustomers should receive relevant status updates."
+    },
+    {
+        "filename": "delivery_tracking.txt",
+        "chunk_id": 2,
+        "content": "uld receive relevant status updates."
+    },
+    {
+        "filename": "device_security.txt",
+        "chunk_id": 1,
+        "content": "EMPLOYEE DEVICE SECURITY\n\nThis is a synthetic demonstration guideline.\nCompany devices should use approved security controls.\nDevices should be locked when unattended.\nSoftware updates should be installed through approved processes.\nLost or stolen devices should be reported immediately."
+    },
+    {
+        "filename": "device_security.txt",
+        "chunk_id": 2,
+        "content": "vices should be reported immediately."
+    },
+    {
+        "filename": "duplicate_payment_review.txt",
+        "chunk_id": 1,
+        "content": "DUPLICATE PAYMENT REVIEW\n\nThis is a synthetic demonstration guideline.\nDuplicate payment reports should be investigated using transaction records.\nEmployees should record relevant transaction references.\nSuspected duplicate charges should be referred to the responsible billing team.\nCustomer updates"
+    },
+    {
+        "filename": "duplicate_payment_review.txt",
+        "chunk_id": 2,
+        "content": "to the responsible billing team.\nCustomer updates should be documented."
+    },
+    {
+        "filename": "employee_attendance.txt",
+        "chunk_id": 1,
+        "content": "EMPLOYEE ATTENDANCE MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nEmployees should record attendance using approved systems.\nAttendance corrections should include supporting information.\nManagers should review attendance exceptions.\nRecords should be handled confidentially."
+    },
+    {
+        "filename": "employee_attendance.txt",
+        "chunk_id": 2,
+        "content": "s should be handled confidentially."
+    },
+    {
+        "filename": "employee_exit_process.txt",
+        "chunk_id": 1,
+        "content": "EMPLOYEE EXIT PROCEDURE\n\nThis is a synthetic demonstration guideline.\nEmployee departures should follow an approved checklist.\nCompany equipment should be returned.\nSystem access should be reviewed and revoked when appropriate.\nRequired handover information should be documented."
+    },
+    {
+        "filename": "employee_exit_process.txt",
+        "chunk_id": 2,
+        "content": "rmation should be documented."
+    },
+    {
+        "filename": "employee_onboarding.txt",
+        "chunk_id": 1,
+        "content": "EMPLOYEE ONBOARDING\n\nThis is a synthetic demonstration guideline.\nNew employees should complete the onboarding process.\nRequired training should be documented.\nSystem access should be approved by responsible managers.\nEmployees should receive relevant workplace policies."
+    },
+    {
+        "filename": "employee_onboarding.txt",
+        "chunk_id": 2,
+        "content": "t workplace policies."
+    },
+    {
+        "filename": "employee_training.txt",
+        "chunk_id": 1,
+        "content": "EMPLOYEE TRAINING GUIDELINES\n\nThis is a synthetic demonstration guideline.\nEmployees should complete assigned training.\nTraining records should be maintained.\nManagers should identify skill development needs.\nTraining effectiveness may be reviewed periodically."
+    },
+    {
+        "filename": "employee_training.txt",
+        "chunk_id": 2,
+        "content": "riodically."
+    },
+    {
+        "filename": "internal_audit.txt",
+        "chunk_id": 1,
+        "content": "INTERNAL AUDIT GUIDELINES\n\nThis is a synthetic demonstration guideline.\nAudit activities should follow approved procedures.\nRelevant records should be available to authorized auditors.\nFindings should be documented accurately.\nCorrective actions should be tracked."
+    },
+    {
+        "filename": "internal_audit.txt",
+        "chunk_id": 2,
+        "content": "ld be tracked."
+    },
+    {
+        "filename": "it_incident_management.txt",
+        "chunk_id": 1,
+        "content": "IT INCIDENT MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nTechnical incidents should be recorded in the IT service system.\nIncident reports should describe the affected service.\nTechnical teams should document investigation steps.\nService restoration should be confirmed."
+    },
+    {
+        "filename": "it_incident_management.txt",
+        "chunk_id": 2,
+        "content": "restoration should be confirmed."
+    },
+    {
+        "filename": "leave_request_process.txt",
+        "chunk_id": 1,
+        "content": "LEAVE REQUEST PROCESS\n\nThis is a synthetic demonstration guideline.\nEmployees should submit leave requests through the approved system.\nRequests should identify the requested dates.\nManagers should review requests according to company procedures.\nLeave decisions should be recorded."
+    },
+    {
+        "filename": "leave_request_process.txt",
+        "chunk_id": 2,
+        "content": "ve decisions should be recorded."
+    },
+    {
+        "filename": "logistics_partner_management.txt",
+        "chunk_id": 1,
+        "content": "LOGISTICS PARTNER MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nLogistics partner details should be maintained accurately.\nService concerns should be documented.\nPartner performance may be reviewed periodically.\nContract and compliance records should be protected."
+    },
+    {
+        "filename": "logistics_partner_management.txt",
+        "chunk_id": 2,
+        "content": "ords should be protected."
+    },
+    {
+        "filename": "network_troubleshooting.txt",
+        "chunk_id": 1,
+        "content": "NETWORK TROUBLESHOOTING\n\nThis is a synthetic demonstration guideline.\nNetwork problems should be documented with affected locations.\nBasic connectivity checks may be performed by authorized staff.\nPersistent issues should be escalated to network administrators.\nResolution steps should be recorded."
+    },
+    {
+        "filename": "network_troubleshooting.txt",
+        "chunk_id": 2,
+        "content": "nistrators.\nResolution steps should be recorded."
+    },
+    {
+        "filename": "password_security.txt",
+        "chunk_id": 1,
+        "content": "PASSWORD SECURITY GUIDELINES\n\nThis is a synthetic demonstration guideline.\nEmployees must protect their account credentials.\nPasswords must not be shared with colleagues.\nMulti-factor authentication should be used where available.\nSuspected credential exposure should be reported immediately."
+    },
+    {
+        "filename": "password_security.txt",
+        "chunk_id": 2,
+        "content": "l exposure should be reported immediately."
+    },
+    {
+        "filename": "payment_failure_support.txt",
+        "chunk_id": 1,
+        "content": "PAYMENT FAILURE SUPPORT\n\nThis is a synthetic demonstration guideline.\nFailed payment reports should be checked against payment gateway records.\nEmployees should record error references.\nCustomers should be guided through approved troubleshooting steps.\nRepeated failures should be referred to technic"
+    },
+    {
+        "filename": "payment_failure_support.txt",
+        "chunk_id": 2,
+        "content": "s.\nRepeated failures should be referred to technical support."
+    },
+    {
+        "filename": "payment_verification.txt",
+        "chunk_id": 1,
+        "content": "PAYMENT VERIFICATION PROCEDURE\n\nThis is a synthetic demonstration guideline.\nPayment status should be verified through approved payment systems.\nEmployees should not rely solely on customer screenshots.\nTransaction references should be recorded securely.\nUnverified payments should be referred to the"
+    },
+    {
+        "filename": "payment_verification.txt",
+        "chunk_id": 2,
+        "content": "ely.\nUnverified payments should be referred to the billing team."
+    },
+    {
+        "filename": "performance_review.txt",
+        "chunk_id": 1,
+        "content": "EMPLOYEE PERFORMANCE REVIEW\n\nThis is a synthetic demonstration guideline.\nPerformance reviews should use documented work objectives.\nManagers should provide constructive feedback.\nDevelopment goals should be recorded.\nReview records should remain confidential."
+    },
+    {
+        "filename": "performance_review.txt",
+        "chunk_id": 2,
+        "content": "fidential."
+    },
+    {
+        "filename": "privacy_incident_reporting.txt",
+        "chunk_id": 1,
+        "content": "PRIVACY INCIDENT REPORTING\n\nThis is a synthetic demonstration guideline.\nSuspected personal data exposure should be reported promptly.\nIncident reports should describe the affected system.\nEmployees should preserve relevant evidence.\nOnly authorized personnel should investigate incidents."
+    },
+    {
+        "filename": "privacy_incident_reporting.txt",
+        "chunk_id": 2,
+        "content": "personnel should investigate incidents."
+    },
+    {
+        "filename": "records_management.txt",
+        "chunk_id": 1,
+        "content": "BUSINESS RECORDS MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nBusiness records should be accurate and traceable.\nRecords should be stored in approved locations.\nChanges should preserve an appropriate audit history.\nAccess should be limited to authorized employees."
+    },
+    {
+        "filename": "records_management.txt",
+        "chunk_id": 2,
+        "content": "d to authorized employees."
+    },
+    {
+        "filename": "refund_documentation.txt",
+        "chunk_id": 1,
+        "content": "REFUND DOCUMENTATION GUIDELINES\n\nThis is a synthetic demonstration guideline.\nRefund cases should contain the transaction reference.\nThe reason for the request should be documented.\nApproval decisions should be recorded.\nRefund completion should be verified using payment records."
+    },
+    {
+        "filename": "refund_documentation.txt",
+        "chunk_id": 2,
+        "content": "erified using payment records."
+    },
+    {
+        "filename": "sales_lead_management.txt",
+        "chunk_id": 1,
+        "content": "SALES LEAD MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nSales leads should be recorded in the approved CRM.\nLead records should include relevant contact information.\nFollow-up activities should be documented.\nDuplicate records should be reviewed."
+    },
+    {
+        "filename": "sales_lead_management.txt",
+        "chunk_id": 2,
+        "content": "eviewed."
+    },
+    {
+        "filename": "sales_opportunity_tracking.txt",
+        "chunk_id": 1,
+        "content": "SALES OPPORTUNITY TRACKING\n\nThis is a synthetic demonstration guideline.\nSales opportunities should be recorded with clear descriptions.\nExpected next steps should be documented.\nOpportunity status should be updated regularly.\nUnusual changes should be reviewed by sales managers."
+    },
+    {
+        "filename": "sales_opportunity_tracking.txt",
+        "chunk_id": 2,
+        "content": "be reviewed by sales managers."
+    },
+    {
+        "filename": "sales_reporting.txt",
+        "chunk_id": 1,
+        "content": "SALES REPORTING GUIDELINES\n\nThis is a synthetic demonstration guideline.\nSales reports should use verified business records.\nReport definitions should be consistent.\nSensitive customer information should be masked.\nReport corrections should be documented."
+    },
+    {
+        "filename": "sales_reporting.txt",
+        "chunk_id": 2,
+        "content": "nted."
+    },
+    {
+        "filename": "secure_file_sharing.txt",
+        "chunk_id": 1,
+        "content": "SECURE FILE SHARING\n\nThis is a synthetic demonstration guideline.\nBusiness files should be shared using approved platforms.\nAccess permissions should be checked before sharing.\nPublic links should not expose confidential information.\nUnnecessary access should be removed."
+    },
+    {
+        "filename": "secure_file_sharing.txt",
+        "chunk_id": 2,
+        "content": "ss should be removed."
+    },
+    {
+        "filename": "shipment_damage.txt",
+        "chunk_id": 1,
+        "content": "DAMAGED SHIPMENT HANDLING\n\nThis is a synthetic demonstration guideline.\nReported shipment damage should be documented.\nAvailable evidence should be collected through approved channels.\nThe responsible logistics team should review the case.\nResolution details should be recorded."
+    },
+    {
+        "filename": "shipment_damage.txt",
+        "chunk_id": 2,
+        "content": "details should be recorded."
+    },
+    {
+        "filename": "software_installation.txt",
+        "chunk_id": 1,
+        "content": "SOFTWARE INSTALLATION GUIDELINES\n\nThis is a synthetic demonstration guideline.\nEmployees should use approved software.\nInstallation requests should receive authorization.\nSoftware sources should be verified.\nUnapproved applications should be reported."
+    },
+    {
+        "filename": "software_installation.txt",
+        "chunk_id": 2,
+        "content": "."
+    },
+    {
+        "filename": "support_escalation_guidelines.txt",
+        "chunk_id": 1,
+        "content": "SUPPORT ESCALATION GUIDELINES\n\nThis is a synthetic demonstration guideline.\nComplex customer issues should be escalated to the appropriate team.\nEscalation records should include the issue and actions already taken.\nThe receiving team should acknowledge ownership.\nResolution details should be record"
+    },
+    {
+        "filename": "support_escalation_guidelines.txt",
+        "chunk_id": 2,
+        "content": "dge ownership.\nResolution details should be recorded in the ticket."
+    },
+    {
+        "filename": "support_quality_assurance.txt",
+        "chunk_id": 1,
+        "content": "SUPPORT QUALITY ASSURANCE\n\nThis is a synthetic demonstration guideline.\nSupport interactions may be reviewed for service quality.\nReviews should assess accuracy, professionalism and helpfulness.\nRecurring service problems should be reported to management.\nTraining should address identified service q"
+    },
+    {
+        "filename": "support_quality_assurance.txt",
+        "chunk_id": 2,
+        "content": "ment.\nTraining should address identified service quality gaps."
+    },
+    {
+        "filename": "support_response_sla.txt",
+        "chunk_id": 1,
+        "content": "CUSTOMER SUPPORT RESPONSE GUIDELINES\n\nThis is a synthetic demonstration guideline.\nCustomer support requests should be acknowledged professionally.\nSupport staff should record the issue description and customer contact details.\nUrgent complaints should be prioritized for review.\nCustomers should rec"
+    },
+    {
+        "filename": "support_response_sla.txt",
+        "chunk_id": 2,
+        "content": "ld be prioritized for review.\nCustomers should receive status updates while issues remain unresolved."
+    },
+    {
+        "filename": "support_shift_handover.txt",
+        "chunk_id": 1,
+        "content": "SUPPORT SHIFT HANDOVER\n\nThis is a synthetic demonstration guideline.\nOutgoing support employees should document unresolved cases.\nHandover notes should identify pending actions.\nSensitive customer information must remain protected.\nIncoming employees should review pending work."
+    },
+    {
+        "filename": "support_shift_handover.txt",
+        "chunk_id": 2,
+        "content": "should review pending work."
+    },
+    {
+        "filename": "support_ticket_management.txt",
+        "chunk_id": 1,
+        "content": "SUPPORT TICKET MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nEvery support request should be recorded in the ticket management system.\nTickets should include an issue category and priority.\nStaff should document troubleshooting steps.\nResolved tickets should include a resolution summary."
+    },
+    {
+        "filename": "support_ticket_management.txt",
+        "chunk_id": 2,
+        "content": "lved tickets should include a resolution summary."
+    },
+    {
+        "filename": "system_maintenance.txt",
+        "chunk_id": 1,
+        "content": "SYSTEM MAINTENANCE PROCEDURE\n\nThis is a synthetic demonstration guideline.\nSystem maintenance should follow an approved schedule.\nAffected users should receive appropriate notifications.\nChanges should be documented.\nSystem availability should be checked after maintenance."
+    },
+    {
+        "filename": "system_maintenance.txt",
+        "chunk_id": 2,
+        "content": "cked after maintenance."
+    },
+    {
+        "filename": "technical_knowledge_base.txt",
+        "chunk_id": 1,
+        "content": "TECHNICAL KNOWLEDGE BASE MANAGEMENT\n\nThis is a synthetic demonstration guideline.\nTechnical solutions should be documented for future reference.\nKnowledge articles should include symptoms and resolution steps.\nOutdated instructions should be reviewed.\nEmployees should use approved technical guidance"
+    },
+    {
+        "filename": "technical_knowledge_base.txt",
+        "chunk_id": 2,
+        "content": ".\nEmployees should use approved technical guidance."
+    },
+    {
+        "filename": "vendor_management.txt",
+        "chunk_id": 1,
+        "content": "VENDOR MANAGEMENT GUIDELINES\n\nThis is a synthetic demonstration guideline.\nVendor information should be maintained in approved records.\nVendor reviews should consider service and compliance requirements.\nContract changes should receive authorization.\nVendor access to company data should be controlle"
+    },
+    {
+        "filename": "vendor_management.txt",
+        "chunk_id": 2,
+        "content": "Vendor access to company data should be controlled."
+    },
+    {
+        "filename": "workplace_conduct.txt",
+        "chunk_id": 1,
+        "content": "WORKPLACE CONDUCT GUIDELINES\n\nThis is a synthetic demonstration guideline.\nEmployees should behave respectfully and professionally.\nWorkplace concerns should be reported through approved channels.\nDiscrimination and harassment concerns should receive appropriate attention.\nConfidential reports shoul"
+    },
+    {
+        "filename": "workplace_conduct.txt",
+        "chunk_id": 2,
+        "content": "appropriate attention.\nConfidential reports should be handled carefully."
     }
 ]

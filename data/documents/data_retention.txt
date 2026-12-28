@@ -1,0 +1,7 @@
+DATA RETENTION GUIDELINES
+
+This is a synthetic demonstration guideline.
+Business records should follow approved retention schedules.
+Unnecessary copies of sensitive information should be avoided.
+Records should be disposed of using approved procedures.
+Retention exceptions should be authorized.

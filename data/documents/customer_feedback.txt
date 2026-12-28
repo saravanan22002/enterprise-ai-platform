@@ -1,0 +1,7 @@
+CUSTOMER FEEDBACK MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Customer feedback should be collected through approved channels.
+Feedback should be categorized by topic.
+Recurring concerns should be shared with relevant departments.
+Improvement actions should be documented.

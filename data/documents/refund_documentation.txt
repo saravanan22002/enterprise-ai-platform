@@ -1,0 +1,7 @@
+REFUND DOCUMENTATION GUIDELINES
+
+This is a synthetic demonstration guideline.
+Refund cases should contain the transaction reference.
+The reason for the request should be documented.
+Approval decisions should be recorded.
+Refund completion should be verified using payment records.

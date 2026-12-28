@@ -1,0 +1,7 @@
+DATA CLASSIFICATION GUIDELINES
+
+This is a synthetic demonstration guideline.
+Business information should be classified according to sensitivity.
+Confidential information should use approved storage systems.
+Employees should follow handling requirements for each classification.
+Unusual data exposure should be reported.

@@ -1,0 +1,7 @@
+BILLING AND INVOICE MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Invoices should contain accurate transaction information.
+Billing records should be checked before an invoice is issued.
+Corrections should be documented.
+Customer billing information must be protected.

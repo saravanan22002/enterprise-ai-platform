@@ -1,0 +1,7 @@
+DELIVERY ADDRESS VERIFICATION
+
+This is a synthetic demonstration guideline.
+Delivery addresses should be checked before dispatch.
+Address corrections should be documented.
+Customer contact details should be protected.
+Unclear delivery information should be referred for confirmation.

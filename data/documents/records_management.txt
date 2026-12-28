@@ -1,0 +1,7 @@
+BUSINESS RECORDS MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Business records should be accurate and traceable.
+Records should be stored in approved locations.
+Changes should preserve an appropriate audit history.
+Access should be limited to authorized employees.

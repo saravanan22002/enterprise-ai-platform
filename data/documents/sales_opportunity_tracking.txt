@@ -1,0 +1,7 @@
+SALES OPPORTUNITY TRACKING
+
+This is a synthetic demonstration guideline.
+Sales opportunities should be recorded with clear descriptions.
+Expected next steps should be documented.
+Opportunity status should be updated regularly.
+Unusual changes should be reviewed by sales managers.

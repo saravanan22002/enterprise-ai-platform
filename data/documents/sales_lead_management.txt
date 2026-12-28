@@ -1,0 +1,7 @@
+SALES LEAD MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Sales leads should be recorded in the approved CRM.
+Lead records should include relevant contact information.
+Follow-up activities should be documented.
+Duplicate records should be reviewed.

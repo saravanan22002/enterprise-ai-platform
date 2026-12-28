@@ -1,0 +1,7 @@
+EMPLOYEE DEVICE SECURITY
+
+This is a synthetic demonstration guideline.
+Company devices should use approved security controls.
+Devices should be locked when unattended.
+Software updates should be installed through approved processes.
+Lost or stolen devices should be reported immediately.

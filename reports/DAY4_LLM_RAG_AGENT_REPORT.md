@@ -138,11 +138,10 @@ Tested the hybrid RAG pipeline through FastAPI Swagger UI.
 | Source references | Correct document or empty list |
 
 ### Current Limitations
-- Tested with one sample policy document containing six chunks.
-- The assessment requirement of 50+ documents is not yet completed.
-- Retrieval quality and similarity threshold require evaluation on a larger document collection.
-- RAGAS evaluation with a 25-question golden dataset has been completed. Evaluation results are documented in the RAGAS Evaluation section.
-
+- Expanded the knowledge base to 50 TXT documents, including the original company policy and 49 synthetic demonstration guidelines.
+- Generated 104 text chunks and indexed them in Qdrant.
+- Retrieval quality and similarity threshold require further evaluation on a larger independent dataset.
+- RAGAS evaluation with a 25-question golden dataset was completed on the earlier six-chunk corpus. Re-evaluation on the expanded corpus remains pending.
 
 ## Qdrant Vector Database Integration
 
@@ -157,8 +156,9 @@ Technologies:
 - Collection: `enterprise_documents`
 
 ### Data Storage
-- Stored 6 document chunks in Qdrant.
-- Stored corresponding 384-dimensional embeddings.
+- Loaded 50 TXT documents.
+- Generated 104 text chunks.
+- Stored 104 corresponding 384-dimensional embeddings in Qdrant.
 - Verified collection status as green.
 - Implemented persistent local storage in `outputs/qdrant_db`.
 
@@ -181,8 +181,8 @@ The updated retrieval pipeline combines:
 | FastAPI unsupported question | HTTP 200 |
 
 ### Current Limitations
-- Tested with only 6 chunks from one sample policy document.
-- The assessment requirement of 50+ documents remains pending.
+- The knowledge base contains 50 documents, including 49 synthetic demonstration guidelines.
+- The documents are demonstration data and should not be treated as verified company policies.
 - Production deployment, access control and larger-scale retrieval evaluation remain future work.
 
 
@@ -225,7 +225,39 @@ Created a golden evaluation dataset containing 25 questions based on the sample 
 - A few individual questions received low faithfulness scores despite apparently correct answers, so those cases require manual review.
 
 ### Evaluation Limitations
-- Evaluation uses one sample policy document containing only six chunks.
-- The 25 questions are based on the same limited document corpus.
+- The original evaluation used one sample policy document containing six chunks.
+- The 25 questions were based on the original limited document corpus.
 - The results are preliminary and do not establish production-level RAG performance.
-- Evaluation with 50+ documents and a broader independent test dataset remains future work.
+- RAGAS evaluation must be rerun against the expanded 50-document, 104-chunk knowledge base.
+
+
+## 50-Document Knowledge Base Expansion
+
+### Document Ingestion
+- Expanded the document collection to 50 TXT files.
+- Retained the original `company_policy.txt`.
+- Added 49 synthetic demonstration guideline documents across customer support, billing, data security, HR, IT, sales, delivery and operations.
+
+### Embedding Generation
+- Embedding model: all-MiniLM-L6-v2.
+- Total text chunks: 104.
+- Embedding dimensions: 384.
+- Saved embeddings to `outputs/rag_results/document_embeddings.npy`.
+- Saved chunk metadata to `outputs/rag_results/document_chunks.json`.
+
+### Qdrant Indexing
+- Collection: `enterprise_documents`.
+- Total stored vectors: 104.
+- Vector status: green.
+- Database: `outputs/qdrant_db`.
+
+### Retrieval Testing
+
+| Test | Result |
+|---|---|
+| CRM data quality retrieval | Passed |
+| Duplicate payment policy retrieval | Passed |
+| Unsupported employee bonus question | Correctly abstained |
+
+### Important Data Limitation
+The 49 additional documents are synthetic demonstration guidelines generated for this project. They are not actual company documents or verified organizational policies.

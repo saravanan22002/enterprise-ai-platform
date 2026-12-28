@@ -1,0 +1,7 @@
+PAYMENT VERIFICATION PROCEDURE
+
+This is a synthetic demonstration guideline.
+Payment status should be verified through approved payment systems.
+Employees should not rely solely on customer screenshots.
+Transaction references should be recorded securely.
+Unverified payments should be referred to the billing team.

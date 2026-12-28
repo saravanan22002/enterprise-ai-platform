@@ -1,0 +1,7 @@
+PAYMENT FAILURE SUPPORT
+
+This is a synthetic demonstration guideline.
+Failed payment reports should be checked against payment gateway records.
+Employees should record error references.
+Customers should be guided through approved troubleshooting steps.
+Repeated failures should be referred to technical support.

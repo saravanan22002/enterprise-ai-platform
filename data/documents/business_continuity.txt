@@ -1,0 +1,7 @@
+BUSINESS CONTINUITY GUIDELINES
+
+This is a synthetic demonstration guideline.
+Critical business processes should have documented continuity plans.
+Responsible employees should understand recovery procedures.
+Continuity plans should be reviewed periodically.
+Disruptions should be recorded and assessed.

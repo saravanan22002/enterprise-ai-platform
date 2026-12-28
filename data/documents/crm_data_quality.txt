@@ -1,0 +1,7 @@
+CRM DATA QUALITY
+
+This is a synthetic demonstration guideline.
+CRM records should contain accurate information.
+Employees should update outdated contact details.
+Duplicate customer records should be reported.
+Access to customer information should remain controlled.

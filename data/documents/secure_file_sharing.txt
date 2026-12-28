@@ -1,0 +1,7 @@
+SECURE FILE SHARING
+
+This is a synthetic demonstration guideline.
+Business files should be shared using approved platforms.
+Access permissions should be checked before sharing.
+Public links should not expose confidential information.
+Unnecessary access should be removed.

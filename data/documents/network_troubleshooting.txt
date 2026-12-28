@@ -1,0 +1,7 @@
+NETWORK TROUBLESHOOTING
+
+This is a synthetic demonstration guideline.
+Network problems should be documented with affected locations.
+Basic connectivity checks may be performed by authorized staff.
+Persistent issues should be escalated to network administrators.
+Resolution steps should be recorded.

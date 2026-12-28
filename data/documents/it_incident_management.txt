@@ -1,0 +1,7 @@
+IT INCIDENT MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Technical incidents should be recorded in the IT service system.
+Incident reports should describe the affected service.
+Technical teams should document investigation steps.
+Service restoration should be confirmed.

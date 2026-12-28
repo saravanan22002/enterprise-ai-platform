@@ -1,0 +1,7 @@
+SUPPORT ESCALATION GUIDELINES
+
+This is a synthetic demonstration guideline.
+Complex customer issues should be escalated to the appropriate team.
+Escalation records should include the issue and actions already taken.
+The receiving team should acknowledge ownership.
+Resolution details should be recorded in the ticket.

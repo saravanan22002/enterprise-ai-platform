@@ -1,0 +1,7 @@
+EMPLOYEE EXIT PROCEDURE
+
+This is a synthetic demonstration guideline.
+Employee departures should follow an approved checklist.
+Company equipment should be returned.
+System access should be reviewed and revoked when appropriate.
+Required handover information should be documented.

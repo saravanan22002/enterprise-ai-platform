@@ -1,0 +1,7 @@
+EMPLOYEE ATTENDANCE MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Employees should record attendance using approved systems.
+Attendance corrections should include supporting information.
+Managers should review attendance exceptions.
+Records should be handled confidentially.

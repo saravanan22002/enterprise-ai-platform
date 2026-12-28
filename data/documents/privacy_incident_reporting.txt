@@ -1,0 +1,7 @@
+PRIVACY INCIDENT REPORTING
+
+This is a synthetic demonstration guideline.
+Suspected personal data exposure should be reported promptly.
+Incident reports should describe the affected system.
+Employees should preserve relevant evidence.
+Only authorized personnel should investigate incidents.

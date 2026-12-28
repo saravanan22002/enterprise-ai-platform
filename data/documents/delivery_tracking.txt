@@ -1,0 +1,7 @@
+DELIVERY TRACKING GUIDELINES
+
+This is a synthetic demonstration guideline.
+Shipment references should be recorded accurately.
+Delivery status should be checked through approved tracking sources.
+Delayed shipments should be investigated.
+Customers should receive relevant status updates.

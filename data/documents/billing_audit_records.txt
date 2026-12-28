@@ -1,0 +1,7 @@
+BILLING AUDIT RECORDS
+
+This is a synthetic demonstration guideline.
+Billing adjustments should have an audit trail.
+Employees should document the reason for each adjustment.
+Access to billing records should be restricted.
+Audit findings should be reported through approved channels.

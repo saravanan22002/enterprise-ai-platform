@@ -1,0 +1,7 @@
+VENDOR MANAGEMENT GUIDELINES
+
+This is a synthetic demonstration guideline.
+Vendor information should be maintained in approved records.
+Vendor reviews should consider service and compliance requirements.
+Contract changes should receive authorization.
+Vendor access to company data should be controlled.

@@ -1,0 +1,7 @@
+DELIVERY EXCEPTION HANDLING
+
+This is a synthetic demonstration guideline.
+Failed delivery attempts should be recorded.
+The reason for each exception should be investigated.
+Follow-up actions should be assigned to the responsible team.
+Customers should receive appropriate updates.

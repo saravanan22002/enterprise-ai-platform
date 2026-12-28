@@ -1,0 +1,7 @@
+SUPPORT TICKET MANAGEMENT
+
+This is a synthetic demonstration guideline.
+Every support request should be recorded in the ticket management system.
+Tickets should include an issue category and priority.
+Staff should document troubleshooting steps.
+Resolved tickets should include a resolution summary.
