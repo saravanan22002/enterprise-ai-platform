@@ -141,7 +141,7 @@ Tested the hybrid RAG pipeline through FastAPI Swagger UI.
 - Tested with one sample policy document containing six chunks.
 - The assessment requirement of 50+ documents is not yet completed.
 - Retrieval quality and similarity threshold require evaluation on a larger document collection.
-- RAGAS evaluation and a 20–30 question golden dataset are still pending.
+- RAGAS evaluation with a 25-question golden dataset has been completed. Evaluation results are documented in the RAGAS Evaluation section.
 
 
 ## Qdrant Vector Database Integration
@@ -184,3 +184,48 @@ The updated retrieval pipeline combines:
 - Tested with only 6 chunks from one sample policy document.
 - The assessment requirement of 50+ documents remains pending.
 - Production deployment, access control and larger-scale retrieval evaluation remain future work.
+
+
+## RAGAS Evaluation
+
+### Evaluation Dataset
+Created a golden evaluation dataset containing 25 questions based on the sample company policy document.
+
+- Total questions: 25
+- Supported questions: 20
+- Unsupported questions: 5
+- Evaluation framework: RAGAS 0.4.4
+- Evaluation LLM: Qwen2.5:1.5B through Ollama
+
+### Evaluation Metrics
+
+| Metric | Average Score |
+|---|---:|
+| Faithfulness | 0.9000 |
+| Answer Relevancy | 0.7713 |
+| Context Precision | 0.9458 |
+| Context Recall | 0.9500 |
+
+### Unsupported Question Handling
+- Tested 5 questions whose answers were not available in the policy document.
+- All 5 questions correctly received a no-information response.
+- Correct abstention rate: 100%.
+
+### Evaluation Artifacts
+- `data/evaluation/rag_golden_dataset.json`
+- `src/create_rag_eval_dataset.py`
+- `src/evaluate_rag.py`
+- `outputs/rag_evaluation/ragas_results.csv`
+- `outputs/rag_evaluation/ragas_report.txt`
+
+### Evaluation Observations
+- Context precision and recall were strong on this evaluation dataset.
+- Faithfulness was 0.90, indicating that some generated answers need further validation.
+- Answer relevancy was 0.7713 and can be improved.
+- A few individual questions received low faithfulness scores despite apparently correct answers, so those cases require manual review.
+
+### Evaluation Limitations
+- Evaluation uses one sample policy document containing only six chunks.
+- The 25 questions are based on the same limited document corpus.
+- The results are preliminary and do not establish production-level RAG performance.
+- Evaluation with 50+ documents and a broader independent test dataset remains future work.
