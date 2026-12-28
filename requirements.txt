@@ -16,3 +16,4 @@ joblib
 spacy
 torch
 transformers
+rank-bm25

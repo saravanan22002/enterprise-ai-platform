@@ -109,3 +109,36 @@ Total: 6 passed, 0 failed.
 Successfully implemented a local LLM-powered document analysis and RAG system, exposed it through FastAPI, and integrated a controlled AI agent with existing machine learning models.
 
 The agent's automated test suite passed all six tests.
+
+
+## Hybrid RAG Enhancement
+
+### Retrieval Architecture
+Implemented a hybrid retrieval system combining:
+- **Vector Search:** Sentence Transformers (`all-MiniLM-L6-v2`) with cosine similarity.
+- **Keyword Search:** BM25 using `rank-bm25`.
+- **Result Fusion:** Reciprocal Rank Fusion (RRF) to combine vector and keyword rankings.
+- **Relevance Filtering:** Similarity threshold of 0.30 to filter irrelevant documents.
+
+### Answer Generation
+- Integrated the local Qwen2.5:1.5B model through Ollama.
+- Improved prompts to prioritize exact policy statements.
+- Added instructions to avoid guessing or mixing unrelated policies.
+- Returns a fallback response when relevant information is unavailable.
+
+### API Testing
+Tested the hybrid RAG pipeline through FastAPI Swagger UI.
+
+| Test | Result |
+|---|---|
+| Duplicate payment complaints | Correctly answered: The billing team. |
+| Unsupported salary increment question | Correctly returned no relevant information. |
+| Supported question API response | HTTP 200 |
+| Unsupported question API response | HTTP 200 |
+| Source references | Correct document or empty list |
+
+### Current Limitations
+- Tested with one sample policy document containing six chunks.
+- The assessment requirement of 50+ documents is not yet completed.
+- Retrieval quality and similarity threshold require evaluation on a larger document collection.
+- RAGAS evaluation and a 20–30 question golden dataset are still pending.
