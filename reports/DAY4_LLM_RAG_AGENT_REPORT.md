@@ -363,3 +363,60 @@ This verified that the existing RAG grounding and fallback behaviour remained fu
 - `src/rag_api.py`
 - `src/rag_api_backup.py` (local backup; not required in Git)
 
+## 13. PostgreSQL Conversation History Integration
+
+### Objective
+Integrated PostgreSQL with the Enterprise AI RAG API to persist user questions, generated answers, source documents, and conversation history.
+
+### Database Configuration
+- Database: `enterprise_ai_history`
+- Application user: `enterprise_ai_app`
+- Database: PostgreSQL 18
+- Python driver: `psycopg`
+- Environment configuration: `python-dotenv`
+- Credentials stored in `.env`, excluded from Git.
+
+### Database Schema
+Created the `conversation_history` table with:
+- `id`: Auto-incrementing primary key.
+- `conversation_id`: UUID identifying a conversation.
+- `question`: User's question.
+- `answer`: Generated answer.
+- `sources`: JSONB source-document list.
+- `created_at`: Timestamp of the saved message.
+
+Added an index on `conversation_id` and `created_at` for efficient history retrieval.
+
+### API Enhancements
+- `POST /ask`: Processes questions and saves conversation records.
+- `POST /ask/async`: Asynchronous API endpoint with database persistence.
+- `POST /ask/stream`: Returns the validated answer as NDJSON chunks and saves the conversation.
+- `GET /history/{conversation_id}`: Retrieves conversation history.
+
+### Validation Results
+
+| Test | Result |
+|---|---|
+| Save supported questions | Passed |
+| Retrieve conversation history | Passed |
+| Store multiple messages in one conversation | Passed |
+| Retrieve an empty conversation | Passed |
+| Handle unsupported questions | Passed |
+| Persist fallback answers | Passed |
+| Async endpoint persistence | Passed |
+| Streaming endpoint persistence | Passed |
+
+### Security and Configuration
+- Database credentials are stored in `.env`.
+- `.env` is excluded from Git.
+- `.env.example` provides placeholder configuration.
+- PostgreSQL uses password authentication.
+- A dedicated application database user is used.
+
+### Limitations
+- This is a local PostgreSQL demonstration.
+- Conversation history endpoints do not yet implement user authentication or authorization.
+- Streaming sends chunks of an already generated answer; it is not live token-by-token LLM streaming.
+
+### Outcome
+Successfully integrated PostgreSQL conversation persistence with the FastAPI RAG application and verified saving and retrieving supported and unsupported question records.
