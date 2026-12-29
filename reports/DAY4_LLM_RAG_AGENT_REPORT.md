@@ -302,3 +302,64 @@ The 49 additional documents are synthetic demonstration guidelines generated for
 - The golden dataset contains only 25 questions.
 - RAGAS scores depend on the evaluator model and should be interpreted as preliminary.
 - Further testing with real organizational documents and a larger independent question set is required.
+
+
+## 12. FastAPI Asynchronous and Streaming API
+
+### Implementation
+
+Upgraded the Enterprise AI Customer Intelligence API using FastAPI.
+
+Implemented endpoints:
+
+1. `GET /health` – API health monitoring.
+2. `POST /ask` – Standard RAG question answering.
+3. `POST /ask/async` – Asynchronous request handling using a thread pool.
+4. `POST /ask/stream` – Streams validated answers using NDJSON.
+
+### Technical Features
+
+- FastAPI REST API with Pydantic request validation.
+- Integration with the existing hybrid RAG pipeline.
+- Qdrant document retrieval and Ollama answer generation.
+- Source document attribution.
+- Thread-pool execution for blocking RAG operations.
+- NDJSON streaming response format.
+- HTTP exception handling.
+- Grounded answers with unsupported-question fallback.
+- Interactive API documentation through Swagger UI.
+
+### Testing Results
+
+| Test | Result |
+|---|---|
+| GET /health | Passed – HTTP 200 |
+| POST /ask | Passed – HTTP 200 |
+| POST /ask/async | Passed – HTTP 200 |
+| POST /ask/stream | Passed – HTTP 200 |
+| Unsupported vacation-days question | Passed – Correct fallback |
+| Streaming content type | Passed – application/x-ndjson |
+
+### Safety Validation
+
+Tested an unsupported question:
+
+"How many vacation days do employees receive?"
+
+The API returned:
+
+"I could not find this information in the company documents."
+
+This verified that the existing RAG grounding and fallback behaviour remained functional after the API upgrade.
+
+### Implementation Notes
+
+- Streaming currently sends the complete validated answer in chunks after generation. It is not live token-by-token Ollama generation.
+- The asynchronous endpoint offloads synchronous retrieval and generation to a thread pool.
+- API testing was performed locally using Swagger UI and PowerShell.
+
+### Files
+
+- `src/rag_api.py`
+- `src/rag_api_backup.py` (local backup; not required in Git)
+
