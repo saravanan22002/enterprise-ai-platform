@@ -420,3 +420,56 @@ Added an index on `conversation_id` and `created_at` for efficient history retri
 
 ### Outcome
 Successfully integrated PostgreSQL conversation persistence with the FastAPI RAG application and verified saving and retrieving supported and unsupported question records.
+
+## 14. Enterprise Agent Enhancements
+
+### 14.1 Six Allowlisted Tools
+
+The enterprise agent supports six controlled tools:
+
+1. `search_policy` – searches company policy documents.
+2. `analyze_document` – analyzes company documents.
+3. `classify_ticket` – predicts ticket category and sentiment.
+4. `classify_priority` – identifies ticket priority.
+5. `classify_intent` – identifies ticket intent.
+6. `request_sensitive_action` – requests approval for sensitive actions.
+
+### 14.2 Agent Safety and Control
+
+- Input validation rejects empty or excessively long inputs.
+- Maximum input length is 2,000 characters.
+- Basic prompt-injection and dangerous-command phrase checks are implemented.
+- Tool execution is restricted to the allowlisted tools.
+- Sensitive actions require human approval.
+- Approval is simulated; no real external transaction is performed.
+
+### 14.3 Conversation Memory and Audit Logging
+
+- Conversation memory stores recent agent interactions in application memory.
+- SQLite stores agent audit records, including timestamps, conversation IDs, tool names, statuses, and details.
+- Audit database: `outputs/agent_audit.db`.
+
+### 14.4 Execution and Cost Controls
+
+- The agent uses controlled, keyword-based tool selection.
+- A ReAct-style execution trace records the selected action and observation.
+- Current implementation executes one controlled tool step per request.
+- Maximum configured step count: 6.
+- Estimated cost budget: $0.01.
+- Estimated cost per step: $0.001.
+- Cost values are estimates, not actual LLM billing measurements.
+
+### 14.5 Validation Results
+
+- Six tools registered successfully.
+- Ticket classification routing tested successfully.
+- Sensitive action approval request tested successfully.
+- Normal policy question routing tested successfully.
+- Full automated test suite: 15 tests passed.
+
+### 14.6 Current Limitations
+
+- Agent memory is in-process and resets when the application restarts.
+- Agent routing is keyword-based and is not yet a fully autonomous multi-step ReAct loop.
+- Human approval is simulated and is not connected to an external approval system.
+- Cost tracking uses estimates rather than actual token usage.

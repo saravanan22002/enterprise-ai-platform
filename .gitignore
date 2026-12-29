@@ -10,3 +10,6 @@ __pycache__/
 models/distilbert_ticket_classifier/
 # Qdrant local database
 outputs/qdrant_db/
+
+# Agent runtime database
+outputs/agent_audit.db
