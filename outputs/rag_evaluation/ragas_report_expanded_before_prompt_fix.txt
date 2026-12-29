@@ -1,0 +1,39 @@
+============================================================
+ENTERPRISE AI - RAGAS EVALUATION REPORT
+============================================================
+
+EVALUATION CONFIGURATION
+------------------------------
+RAGAS version: 0.4.4
+LLM evaluator: qwen2.5:1.5b
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Total questions: 25
+Supported questions: 20
+Unsupported questions: 5
+
+EXPANDED KNOWLEDGE BASE
+------------------------------
+Documents loaded: 50
+Indexed text chunks: 104
+Vector dimensions: 384
+Vector database: Qdrant
+Retrieval: Hybrid vector + BM25 + RRF
+
+AVERAGE RAGAS METRICS
+------------------------------
+faithfulness: 0.9500
+answer_relevancy: 0.6757
+context_precision: 0.9458
+context_recall: 1.0000
+
+UNSUPPORTED QUESTION EVALUATION
+------------------------------
+Correct abstentions: 2
+Evaluated abstentions: 5
+Correct abstention rate: 0.4000
+
+KNOWLEDGE BASE NOTES
+------------------------------
+The expanded knowledge base contains the original sample policy and synthetic demonstration documents.
+The 25-question golden dataset is retained for comparison with the earlier evaluation.
+The evaluation is preliminary and does not establish production-level RAG performance.

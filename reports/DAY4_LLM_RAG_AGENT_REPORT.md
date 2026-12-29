@@ -261,3 +261,44 @@ Created a golden evaluation dataset containing 25 questions based on the sample 
 
 ### Important Data Limitation
 The 49 additional documents are synthetic demonstration guidelines generated for this project. They are not actual company documents or verified organizational policies.
+
+
+## Updated RAGAS Evaluation – Expanded Knowledge Base
+
+### Evaluation Configuration
+- Knowledge base: 50 TXT documents (1 original policy document and 49 synthetic demonstration documents).
+- Indexed chunks: 104.
+- Vector database: Qdrant.
+- Retrieval: Hybrid vector search + BM25 + Reciprocal Rank Fusion.
+- Embedding model: all-MiniLM-L6-v2.
+- Evaluation framework: RAGAS 0.4.4.
+- Evaluation LLM: Qwen2.5:1.5B using Ollama.
+- Golden dataset: 25 questions (20 supported and 5 unsupported).
+
+### Evaluation Results
+
+| Metric | Score |
+|---|---:|
+| Faithfulness | 0.9500 |
+| Answer Relevancy | 0.6039 |
+| Context Precision | 0.9458 |
+| Context Recall | 1.0000 |
+
+### Unsupported Question Handling
+- Correct abstentions: 5/5.
+- Correct abstention rate: 100%.
+- Improved the result from 2/5 to 5/5 after strengthening the answer-generation prompt.
+- Tested unsupported questions covering employee bonuses, vacation days, office timings, minimum salary, and courier company information.
+
+### Observations
+- Faithfulness remained at 0.95.
+- Context recall reached 1.00.
+- Context precision remained at 0.9458.
+- Answer relevancy decreased to 0.6039 and requires further investigation.
+- The stricter prompt improved unsupported-question handling.
+
+### Limitations
+- The knowledge base contains synthetic demonstration documents and is not a verified production company knowledge base.
+- The golden dataset contains only 25 questions.
+- RAGAS scores depend on the evaluator model and should be interpreted as preliminary.
+- Further testing with real organizational documents and a larger independent question set is required.

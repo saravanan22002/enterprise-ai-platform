@@ -1,0 +1,20 @@
+ENTERPRISE AI - RAGAS EVALUATION REPORT
+=============================================
+
+Total questions: 25
+Supported questions: 20
+Unsupported questions: 5
+
+AVERAGE RAGAS METRICS
+------------------------------
+faithfulness: 0.9
+answer_relevancy: 0.7713
+context_precision: 0.9458
+context_recall: 0.95
+
+UNSUPPORTED QUESTION EVALUATION
+------------------------------
+Correct abstentions: 5/5
+
+Note: Unsupported questions are evaluated separately. RAGAS metrics are calculated only for supported questions.
+The results are preliminary because the current policy corpus contains only a small number of document chunks.

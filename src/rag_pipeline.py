@@ -134,60 +134,156 @@ def retrieve_documents(query, top_k=3):
     return results
 
 
+
 def generate_answer(question, context):
 
-    if not context.strip():
-        return (
-            "I could not find this information "
-            "in the company documents."
-        )
+    fallback = (
+        "I could not find this information "
+        "in the company documents."
+    )
+
+    if not context or not context.strip():
+        return fallback
 
     prompt = f"""
-You are a precise enterprise policy assistant.
+You are a strict enterprise document question-answering assistant.
 
-STRICT RULES:
-1. Answer using ONLY the provided company policy context.
-2. Identify the exact issue mentioned in the question.
-3. Prefer the policy statement that directly matches the exact issue.
-4. Do not replace a specific policy with a general or related policy.
-5. Do not combine different escalation rules.
-6. Never guess or invent information.
-7. If the exact answer is unavailable, say:
-   "I could not find this information in the company documents."
-8. Keep the answer short and factual.
+YOUR TASK:
+Answer the user's question using only the supplied document context.
 
-IMPORTANT EXAMPLE:
-If the context says:
-"Duplicate payment complaints must be escalated to the billing team."
-The answer to:
-"Which team handles duplicate payment complaints?"
-MUST be:
-"The billing team."
+MANDATORY RULES:
 
-COMPANY POLICY CONTEXT:
+1. Every factual statement in your answer must be directly
+   supported by the supplied context.
+
+2. Before answering, identify whether the context explicitly
+   contains the information requested.
+
+3. If the context does not explicitly contain the requested
+   information, return exactly:
+   {fallback}
+
+4. Never use general knowledge, assumptions, typical business
+   practices, or information from outside the context.
+
+5. Never invent:
+   - Employee salaries
+   - Employee bonuses
+   - Vacation or leave days
+   - Courier or logistics company names
+   - Business timings
+   - Financial figures
+   - Company-specific policies
+
+6. Do not infer missing numbers, dates, names, percentages,
+   companies, or deadlines.
+
+7. Do not treat related information as proof of an answer.
+
+8. If the question asks for a specific company, team, number,
+   percentage, or policy, the exact requested information
+   must be present in the context.
+
+9. Keep answers short and factual.
+
+EXAMPLE 1:
+
+Context:
+Duplicate payment complaints must be escalated to the billing team.
+
+Question:
+Which team handles duplicate payment complaints?
+
+Answer:
+The billing team.
+
+EXAMPLE 2:
+
+Context:
+New employees should complete the onboarding process.
+
+Question:
+How many vacation days do employees receive?
+
+Answer:
+{fallback}
+
+EXAMPLE 3:
+
+Context:
+Shipment references should be recorded accurately.
+
+Question:
+Which courier company does the business use?
+
+Answer:
+{fallback}
+
+DOCUMENT CONTEXT:
 {context}
 
-QUESTION:
+USER QUESTION:
 {question}
 
-ANSWER:
+Return only the answer.
 """
 
     payload = {
         "model": MODEL_NAME,
         "prompt": prompt,
-        "stream": False
+        "stream": False,
+        "options": {
+            "temperature": 0,
+            "top_p": 0.1
+        }
     }
 
-    response = requests.post(
-        OLLAMA_URL,
-        json=payload,
-        timeout=180
-    )
+    try:
 
-    response.raise_for_status()
+        response = requests.post(
+            OLLAMA_URL,
+            json=payload,
+            timeout=180
+        )
 
-    return response.json()["response"]
+        response.raise_for_status()
+
+        answer = response.json()["response"].strip()
+
+        if not answer:
+            return fallback
+
+        # Remove common answer prefixes.
+        if answer.lower().startswith("answer:"):
+            answer = answer[7:].strip()
+
+        # Reject answers that explicitly admit missing evidence
+        # but also introduce an unsupported explanation.
+        missing_phrases = [
+            "not provided in the given context",
+            "not specified in the context",
+            "information is not available",
+            "cannot be determined from the context"
+        ]
+
+        if any(
+            phrase in answer.lower()
+            for phrase in missing_phrases
+        ):
+            return fallback
+
+        return answer
+
+    except requests.RequestException as error:
+
+        print(f"LLM request failed: {error}")
+        return fallback
+
+    except (KeyError, ValueError) as error:
+
+        print(f"Invalid LLM response: {error}")
+        return fallback
+
 
 
 if __name__ == "__main__":
